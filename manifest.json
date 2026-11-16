@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ExtensionForge MV3 Starter",
+  "version": "1.0.0",
+  "description": "Chrome Extension Manifest V3 Starter built with React 19 and TypeScript.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "ExtensionForge Starter"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
