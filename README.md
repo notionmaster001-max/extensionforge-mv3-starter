@@ -1,7 +1,7 @@
 # 🧩 ExtensionForge MV3™ — Chrome Extension Manifest V3 Starter (React 19 + TypeScript)
 
 > **Build & Ship Chrome Extensions to the Web Store Fast**  
-> *Pro Edition (Side Panel API + Storage Sync + Web Store Checklist):* [Get ExtensionForge Pro ($49) ↗](https://notionmaster001.gumroad.com/l/lvxbj) · *Live Portal:* [notion-master-showcase.vercel.app](https://notion-master-showcase.vercel.app/product/extensionforge-mv3)
+> *Pro Edition (Side Panel API + Storage Sync + Web Store Checklist):* [Get ExtensionForge Pro ($49) ↗](https://notionmaster001.gumroad.com/l/lvxbj) · *Live Portal:* [notion-master-showcase-two.vercel.app](https://notion-master-showcase-two.vercel.app/product/extensionforge-mv3)
 
 ---
 
@@ -51,7 +51,7 @@ Then in Google Chrome:
 | **Commercial License** | MIT | **✅ Unlimited Commercial Resale Rights** |
 
 👉 **[Unlock Full Chrome Side Panel Suite on Gumroad ($49) ↗](https://notionmaster001.gumroad.com/l/lvxbj)**  
-👉 **[View Manifest V3 Architecture on Showcase Portal ↗](https://notion-master-showcase.vercel.app/product/extensionforge-mv3)**
+👉 **[View Manifest V3 Architecture on Showcase Portal ↗](https://notion-master-showcase-two.vercel.app/product/extensionforge-mv3)**
 
 ---
 
